@@ -5,7 +5,7 @@
             "views": [
                 {
                     "class": "DepictionMarkdownView",
-                    "markdown": "11Cam15 adds the iPhone 11 Camera App to your iPhone",
+                    "markdown": "BetterCam unlocks the iPhone 11 Camera App to your older iPhone",
                     "useSpacing": true
                 },
                 {
@@ -24,7 +24,7 @@
                     "itemCornerRadius": 6
                 },
                 {
-                    "markdown": "Compatible with iPhone SE - X running iOS 15",
+                    "markdown": "Compatible with iPhone SE - X running iOS 15 - 16",
                     "class": "DepictionMarkdownView",
                     "title": "markdown-description",
                     "useBoldText": true,
@@ -34,12 +34,12 @@
                     "class": "DepictionSeparatorView"
                 },
                 {
-                    "text": "0.0.17",
+                    "text": "1.0.0",
                     "class": "DepictionTableTextView",
                     "title": "Version"
                 },
                 {
-                    "text": "01-04-2023",
+                    "text": "01-12-2026",
                     "class": "DepictionTableTextView",
                     "title": "Last Updated"
                 },
@@ -53,7 +53,7 @@
                     "class": "DepictionSpacerView"
                 },
                 {
-                    "text": "Michael Melita, Flylarb & Ezekiel1998",
+                    "text": "Michael Melita & Ezekiel1998",
                     "class": "DepictionTableTextView",
                     "title": "Developer"
                 },
@@ -68,49 +68,16 @@
 			"tabname": "Changelog",
 			"views": [
 				{				
-					"title": "0.0.17",
+					"title": "1.0.0",
 					"useBoldText": true,
 					"useBottomMargin": true,
 					"class": "DepictionSubheaderView"
 				},
 				{
-					"markdown": "\t\n\u2022 Fixed HD Video on iPhone 6S, SE and 7. Added See Outside the Frame support for Dual Camera Devices (ROOTFUL ONLY)",
+					"markdown": "\t\n\u2022 Initial Release",
 					"useSpacing": false,
 					"class": "DepictionMarkdownView"
 				},
-				{
-					"title": "0.0.16",
-					"useBoldText": true,
-					"useBottomMargin": true,
-					"class": "DepictionSubheaderView"
-				},
-				{
-					"markdown": "\t\n\u2022 Enabled Live Text, new camera font and QuickTake Zoom",
-					"useSpacing": false,
-					"class": "DepictionMarkdownView"
-				},
-				{
-					"title": "0.0.15",
-					"useBoldText": true,
-					"useBottomMargin": true,
-					"class": "DepictionSubheaderView"
-				},
-				{
-					"markdown": "\t\n\u2022 Added iPhone 11 Exposure Slider",
-					"useSpacing": false,
-					"class": "DepictionMarkdownView"
-				},
-				{
-					"title": "0.0.14",
-					"useBoldText": true,
-					"useBottomMargin": true,
-					"class": "DepictionSubheaderView"
-				},
-				{
-					"markdown": "\t\n\u2022 Updated for iOS 15. Enabled iPhone 13 Zoom Plater",
-					"useSpacing": false,
-					"class": "DepictionMarkdownView"
-				}
 			],
 			"class": "DepictionStackView"
 		}
