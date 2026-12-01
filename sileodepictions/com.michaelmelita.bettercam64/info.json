@@ -24,7 +24,7 @@
                     "itemCornerRadius": 6
                 },
                 {
-                    "markdown": "Compatible with iPhone SE - X running iOS 15 - 16",
+                    "markdown": "Compatible with iPhone 6s - X running iOS 15 - 16\n\n**All supported iPhones**\n- iPhone 11 Camera app: QuickTake, new font and controls, 4:3 / 16:9 / 1:1 aspect ratios\n- Exposure slider without locking focus\n- iPhone 11 zoom dial with accurate focal lengths\n- Live Text button always shown (follows Show Detected Text)\n- Auto Low Light FPS for 30 fps video\n- Works in the camera inside other apps (Messages, photo pickers)\n\n**iPhone 7 and 7 Plus**\n- 4K 60 fps and 1080p 240 fps recording\n\n**iPhone 7 Plus, 8 Plus, X**\n- Portrait Lighting with strength control and High-Key Mono\n- Depth Control (f/1.4 - f/16)\n\n**iPhone 8 Plus, X**\n- Smooth video zoom (iOS 16)",
                     "class": "DepictionMarkdownView",
                     "title": "markdown-description",
                     "useBoldText": true,
