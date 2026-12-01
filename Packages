@@ -16,41 +16,25 @@ Depiction: https://michaelmelita1.github.io/depictions/?p=com.ikilledappl3.autof
 Name: AutoFolderClose
 Sileodepiction: https://michaelmelita1.github.io/sileodepictions/com.ikilledappl3.autofolderclose/info.json
 
-Package: com.michaelmelita1.11cam14
-Version: 0.0.11
-Architecture: iphoneos-arm
-Maintainer: Michael Melita
-Installed-Size: 88
-Depends: mobilesubstrate, firmware (>= 14.0)
-Filename: ./debs/com.michaelmelita1.11cam14_0.0.11_iphoneos-arm.deb
-Size: 3966
-MD5sum: 3e958b7823f3fd204b396cb2319ec50a
-SHA1: 3b97eb24defe0762f2b607259e48f6146cbb307d
-SHA256: ba6b426e9be0e07bbe664d7fdb03ed076c1eb67e1e7e3c6634072fba9aa023ff
-Section: Tweaks
-Description: iPhone 11 Camera
-Author: Michael Melita
-Depiction: https://michaelmelita1.github.io/depictions/?p=com.michaelmelita1.11cam14
-Name: 11Cam14
-Sileodepiction: https://michaelmelita1.github.io/sileodepictions/com.michaelmelita1.11cam14/info.json
-
-Package: com.michaelmelita1.11cam15-rootless
-Version: 0.0.17
+Package: com.michaelmelita1.bettercam64
+Version: 1.0.0
 Architecture: iphoneos-arm64
 Maintainer: Michael Melita
-Installed-Size: 88
-Depends: mobilesubstrate, firmware (>>15.0)
-Filename: ./debs/com.michaelmelita1.11cam15_0.0.17_iphoneos-arm64.deb
-Size: 3106
-MD5sum: da4142b2f66de6d0813897e5480fd974
-SHA1: 5172ee7fe17a270a9a7e907ba8da21d9c68c2110
-SHA256: cba3773082f437e94cb266ee119bc95e7856ebe2beab77192c3b0a368ecccbf4
+Installed-Size: 124
+Depends: mobilesubstrate, firmware (>= 15.0), cy+cpu.arm64
+Conflicts: com.michaelmelita1.11cam15, com.michaelmelita1.11cam15-rootless, com.michaelmelita1.exposurecontrol, com.michaelmelita1.bettercam64e
+Replaces: com.michaelmelita1.11cam15, com.michaelmelita1.11cam15-rootless, com.michaelmelita1.exposurecontrol
+Filename: ./debs/com.michaelmelita1.bettercam64_1.0.0_iphoneos-arm64.deb
+Size: 20018
+MD5sum: 2a4718b44d55c4cf3ab5b8a6ca9e79fc
+SHA1: cdac28d76e2ac9d6155f919d29a72211238b650c
+SHA256: b196c2e6b3fc9a7f72013299518cc20331fda8d326de0f111d654e37bc5693c4
 Section: Tweaks
-Description: New Camera app for iOS 15 & 16
-Author: Michael Melita, Flylarb & Ezekiel1998
-Depiction: https://michaelmelita1.github.io/depictions/?p=com.michaelmelita1.11cam15
-Name: 11Cam15
-Sileodepiction: https://michaelmelita1.github.io/sileodepictions/com.michaelmelita1.11cam15/info.json
+Description: iPhone 11 Camera app and features for the iPhone 6s to X (A9 to A11)
+Author: Michael Melita
+Depiction: https://michaelmelita1.github.io/depictions/?p=com.michaelmelita1.bettercam64
+Name: BetterCam64
+Sileodepiction: https://michaelmelita1.github.io/sileodepictions/com.michaelmelita.bettercam64/info.json
 
 Package: com.michaelmelita1.betterpad12
 Version: 0.0.4
@@ -140,41 +124,6 @@ Author: Michael Melita
 Depiction: https://michaelmelita1.github.io/depictions/?p=com.michaelmelita1.detectedtext
 Name: DetectedText
 Sileodepiction: https://michaelmelita1.github.io/sileodepictions/com.michaelmelita1.detectedtext/info.json
-
-Package: com.michaelmelita1.exposurecontrol
-Version: 0.0.1
-Architecture: iphoneos-arm64
-Maintainer: Michael Melita
-Installed-Size: 72
-Depends: mobilesubstrate, firmware (>= 15.0), cy+model.iphone (= 11.2) | cy+model.iphone (= 11.4) | cy+model.iphone (= 11.6) | cy+model.iphone (= 11.8)
-Filename: ./debs/com.michaelmelita1.exposurecontrol_0.0.1_iphoneos-arm64.deb
-Size: 2486
-MD5sum: 71a10b394fe300b0429b829a48242eb8
-SHA1: a1db686c0d16bb71e1601827c271dd8cb1fd3689
-SHA256: 421cf21643329e3086f5bbdba4c1cb65aba8e3612c05fc65e3d3998644fde2bf
-Section: Tweaks
-Description: Exposure Control for iPhone XS
-Author: Michael Melita
-Name: ExposureControl
-Sileodepiction: https://michaelmelita1.github.io/sileodepictions/com.michaelmelita1.exposurecontrol/info.json
-
-Package: com.michaelmelita1.frontcammirror
-Version: 0.0.1
-Architecture: iphoneos-arm
-Maintainer: Michael Melita
-Installed-Size: 88
-Depends: mobilesubstrate, firmware (>= 14.0)
-Filename: ./debs/com.michaelmelita1.frontcammirror_0.0.1_iphoneos-arm.deb
-Size: 2378
-MD5sum: a4794e337878aa2754e45969d7d8243f
-SHA1: e50f3573146d7d3aea4f4b89a15bd6d443cee785
-SHA256: 2ed0562ec9671196d2621df50fdab34e577d2f5cfcbc638979c250a666400564
-Section: Tweaks
-Description: Mirror the front camera
-Author: Michael Melita
-Depiction: https://michaelmelita1.github.io/depictions/?p=com.michaelmelita1.frontcammirror
-Name: FrontCamMirror
-Sileodepiction: https://michaelmelita1.github.io/sileodepictions/com.michaelmelita1.frontcammirror/info.json
 
 Package: com.michaelmelita1.fxxkhaptictouch
 Version: 0.0.1
@@ -379,22 +328,6 @@ Author: LaVie and Michael Melita
 Depiction: https://michaelmelita1.github.io/depictions/?p=com.michaelmelita1.widebydefault
 Name: WidebyDefault
 Sileodepiction: https://michaelmelita1.github.io/sileodepictions/com.michaelmelita1.widebydefault/info.json
-
-Package: com.ps.highweather
-Version: 1.0.0-2+debug
-Architecture: iphoneos-arm64
-Maintainer: PoomSmart
-Installed-Size: 72
-Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0)
-Filename: ./debs/com.ps.highweather_1.0.0-2+debug_iphoneos-arm64.deb
-Size: 2830
-MD5sum: 6e43a436cb06e87ce5aace9f7439d8d0
-SHA1: 1f6d1c1144649cf732ff5ef52efeee6bd596316d
-SHA256: 8566ebb1c02b2cedb46253fc3fc3bf2d8d514bdeb1c8a548b7a54d89f19e9f12
-Section: Tweaks
-Description: Best graphics for iOS 15 Weather app
-Author: PoomSmart
-Name: HighWeather
 
 Package: com.rpetrich.fastblurrednotificationcenter
 Version: 0.2
