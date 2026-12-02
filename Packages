@@ -16,6 +16,22 @@ Depiction: https://michaelmelita1.github.io/depictions/?p=com.ikilledappl3.autof
 Name: AutoFolderClose
 Sileodepiction: https://michaelmelita1.github.io/sileodepictions/com.ikilledappl3.autofolderclose/info.json
 
+Package: com.michaelmelita1.airdropforever
+Version: 0.1.0
+Architecture: iphoneos-arm64
+Maintainer: Michael Melita
+Installed-Size: 200
+Depends: mobilesubstrate, firmware (>= 15.0)
+Filename: ./debs/com.michaelmelita1.airdropforever_0.1.0_iphoneos-arm64.deb
+Size: 5586
+MD5sum: a0e02330a50be6b7497b47f4ec2aceb4
+SHA1: 6d1dba163eb45393b3aaad71e4ce00b2d22691cb
+SHA256: e4bbcefd646880d0974d7d03bc8c91221b48197a73ed6c2da750e26f5787eda7
+Section: Tweaks
+Description: AirDrop "Everyone" stays on until you change it, like before iOS 16.2 (no 10-minute limit).
+Author: Michael Melita
+Name: AirDropForever
+
 Package: com.michaelmelita1.bettercam64
 Version: 1.0.0
 Architecture: iphoneos-arm64
