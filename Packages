@@ -278,6 +278,22 @@ Author: Michael Melita
 Depiction: https://michaelmelita1.github.io/depictions/?p=com.michaelmelita1.lowgraphics
 Name: LowGraphics
 
+Package: com.michaelmelita1.nativeaod
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Maintainer: Michael Melita
+Installed-Size: 168
+Depends: mobilesubstrate, firmware (>= 16.0)
+Filename: ./debs/com.michaelmelita1.nativeaod_1.0.0_iphoneos-arm64.deb
+Size: 4878
+MD5sum: b6477ddbb7fefa1d09d948d452578cd4
+SHA1: b509134c263a5a4d375edc74a10e1dd37aa400c4
+SHA256: 6d452d13faa685d8849d3fdad0502b32a169ec9dc5c184d6d69451aad95d97cd
+Section: Tweaks
+Description: Apple's own Always-On display on the OLED iPhones X to 13 Pro Max (iOS 16-27). Uses more battery than on a 14 Pro.
+Author: Michael Melita
+Name: NativeAOD
+
 Package: com.michaelmelita1.nightshift32
 Version: 1.0.0
 Architecture: iphoneos-arm
