@@ -294,6 +294,22 @@ Description: Apple's own Always-On display on the OLED iPhones X to 13 Pro Max (
 Author: Michael Melita
 Name: NativeAOD
 
+Package: com.michaelmelita1.nativeaod
+Version: 1.0.3
+Architecture: iphoneos-arm64
+Maintainer: Michael Melita
+Installed-Size: 172
+Depends: mobilesubstrate, firmware (>= 16.0)
+Filename: ./debs/com.michaelmelita1.nativeaod_1.0.3_iphoneos-arm64.deb
+Size: 9070
+MD5sum: 8c11b1c371c0c6b61d067922b7c1e1db
+SHA1: 0829812b085124c5ba066ecda702a69f5367c00d
+SHA256: 5d0a523e11d891ef96bf9a7a8aefde4b85008eff53ed48ae219c39e1adaa156f
+Section: Tweaks
+Description: Apple's own Always-On display on the OLED iPhones X to 13 Pro Max (iOS 16-27). Uses more battery than on a 14 Pro.
+Author: Michael Melita
+Name: NativeAOD
+
 Package: com.michaelmelita1.nightshift32
 Version: 1.0.0
 Architecture: iphoneos-arm
