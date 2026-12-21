@@ -34,12 +34,12 @@
                     "class": "DepictionSeparatorView"
                 },
                 {
-                    "text": "1.0.0",
+                    "text": "1.1.2",
                     "class": "DepictionTableTextView",
                     "title": "Version"
                 },
                 {
-                    "text": "01-12-2026",
+                    "text": "21-12-2026",
                     "class": "DepictionTableTextView",
                     "title": "Last Updated"
                 },
@@ -77,7 +77,7 @@
 					"markdown": "\t\n\u2022 Initial Release",
 					"useSpacing": false,
 					"class": "DepictionMarkdownView"
-				},
+				}
 			],
 			"class": "DepictionStackView"
 		}
