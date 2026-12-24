@@ -23,14 +23,15 @@ Maintainer: Michael Melita
 Installed-Size: 200
 Depends: mobilesubstrate, firmware (>= 15.0)
 Filename: ./debs/com.michaelmelita1.airdropforever_0.1.0_iphoneos-arm64.deb
-Size: 5586
-MD5sum: a0e02330a50be6b7497b47f4ec2aceb4
-SHA1: 6d1dba163eb45393b3aaad71e4ce00b2d22691cb
-SHA256: e4bbcefd646880d0974d7d03bc8c91221b48197a73ed6c2da750e26f5787eda7
+Size: 5628
+MD5sum: a91dcb611d5ca64bbb532a7e3e9260fa
+SHA1: 31ef96f5130ecd8b745e710bb12f03c75e6312b3
+SHA256: 0276ca2a4ff6785c0b63de8d2a58e09ebf800d96f9726b2ea43cdbcb5a14ae70
 Section: Tweaks
 Description: AirDrop "Everyone" stays on until you change it, like before iOS 16.2 (no 10-minute limit).
 Author: Michael Melita
 Name: AirDropForever
+Sileodepiction: https://michaelmelita1.github.io/sileodepictions/com.michaelmelita1.airdropforever/info.json
 
 Package: com.michaelmelita1.bettercam64
 Version: 1.0.0
@@ -305,14 +306,15 @@ Maintainer: Michael Melita
 Installed-Size: 168
 Depends: mobilesubstrate, firmware (>= 16.0)
 Filename: ./debs/com.michaelmelita1.nativeaod_1.0.0_iphoneos-arm64.deb
-Size: 4878
-MD5sum: b6477ddbb7fefa1d09d948d452578cd4
-SHA1: b509134c263a5a4d375edc74a10e1dd37aa400c4
-SHA256: 6d452d13faa685d8849d3fdad0502b32a169ec9dc5c184d6d69451aad95d97cd
+Size: 4918
+MD5sum: b0968e8a237a8469a608ee9bde79478d
+SHA1: fdbaf72c0d06560b1255c07c4e184e1b58fe26f5
+SHA256: 418704378a6def4546419de8a3df2189b662c7bf36f54709feb25180c34fc955
 Section: Tweaks
 Description: Apple's own Always-On display on the OLED iPhones X to 13 Pro Max (iOS 16-27). Uses more battery than on a 14 Pro.
 Author: Michael Melita
 Name: NativeAOD
+Sileodepiction: https://michaelmelita1.github.io/sileodepictions/com.michaelmelita1.nativeaod/info.json
 
 Package: com.michaelmelita1.nativeaod
 Version: 1.0.3
@@ -321,14 +323,15 @@ Maintainer: Michael Melita
 Installed-Size: 172
 Depends: mobilesubstrate, firmware (>= 16.0)
 Filename: ./debs/com.michaelmelita1.nativeaod_1.0.3_iphoneos-arm64.deb
-Size: 9070
-MD5sum: 8c11b1c371c0c6b61d067922b7c1e1db
-SHA1: 0829812b085124c5ba066ecda702a69f5367c00d
-SHA256: 5d0a523e11d891ef96bf9a7a8aefde4b85008eff53ed48ae219c39e1adaa156f
+Size: 9106
+MD5sum: 603750560fd58e7ef9005384c4bc3356
+SHA1: f2b66fbafeebd16ebd0dc8eafa78240be4ba3e14
+SHA256: ad1dcebbf268bfbbfea86382223c55814ec63c98645128f4ad51d86097a6ae64
 Section: Tweaks
 Description: Apple's own Always-On display on the OLED iPhones X to 13 Pro Max (iOS 16-27). Uses more battery than on a 14 Pro.
 Author: Michael Melita
 Name: NativeAOD
+Sileodepiction: https://michaelmelita1.github.io/sileodepictions/com.michaelmelita1.nativeaod/info.json
 
 Package: com.michaelmelita1.nightshift32
 Version: 1.0.0
