@@ -53,6 +53,17 @@
             "tabname": "Changelog",
             "views": [
                 {
+                    "title": "1.0.3",
+                    "useBoldText": true,
+                    "useBottomMargin": true,
+                    "class": "DepictionSubheaderView"
+                },
+                {
+                    "markdown": "\t\n\u2022 Fixed Brightness adjustment not working when entering AOD",
+                    "useSpacing": false,
+                    "class": "DepictionMarkdownView"
+                },
+                {
                     "title": "1.0.0",
                     "useBoldText": true,
                     "useBottomMargin": true,
