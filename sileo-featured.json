@@ -20,6 +20,12 @@
          "title":"InteractiveSiri",
          "package":"com.michaelmelita1.interactivesiri",
          "hideShadow":false
+      },
+      {
+         "url":"https://michaelmelita1.github.io/CydiaIcon.png",
+         "title":"Little16",
+         "package":"com.michaelmelita1.little16",
+         "hideShadow":false
       }
    ]
 }
